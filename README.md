@@ -5,43 +5,43 @@ My name is Nikolaos Dimopoulos. I am a sofware developer (primarily PHP) and am 
 #### 📈 My GitHub Statistics
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg?v=dcc63bf0">
-  <img alt="My GitHub Statistics" src="./assets/stats-light.svg?v=dcc63bf0">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg?v=a54ca6b1">
+  <img alt="My GitHub Statistics" src="./assets/stats-light.svg?v=a54ca6b1">
 </picture>
 
 #### 👷 Work in Progress
 
-- [phalcon/phalcon.io](https://github.com/phalcon/phalcon.io) - phalcon.io website (17h ago)
-- [phalcon/migrations](https://github.com/phalcon/migrations) - Generate or migrate database changes via migrations. (17h ago)
+- [phalcon/bridge-psr3](https://github.com/phalcon/bridge-psr3) - Bridge PSR-3 connects the Phalcon logger and the PSR-3 standard in both directions (17h ago)
 - [phalcon/assets](https://github.com/phalcon/assets) - This repository holds all the assets that Phalcon sites use (17h ago)
+- [phalcon/blog](https://github.com/phalcon/blog) - Phalcon Framework's blog (17h ago)
+- [phalcon/talon](https://github.com/phalcon/talon) - Test harness and Phalcon bootstrapping for PHPUnit and beyond - the part of Phalcon that catches the bugs. (17h ago)
+- [phalcon/migrations](https://github.com/phalcon/migrations) - Generate or migrate database changes via migrations. (17h ago)
+- [phalcon/debugbar](https://github.com/phalcon/debugbar) (17h ago)
 - [phalcon/crest](https://github.com/phalcon/crest) (17h ago)
 - [phalcon/documentation](https://github.com/phalcon/documentation) - Official Phalcon Documentation (17h ago)
-- [phalcon/phalcon](https://github.com/phalcon/phalcon) - Phalcon Framework as a PHP implementation (17h ago)
-- [phalcon/traits](https://github.com/phalcon/traits) - Traits used primarily in the v6 package but also available as a helper package for applications (1d ago)
-- [phalcon/phql](https://github.com/phalcon/phql) - Phalcon Query Language (PHQL). (1d ago)
-- [phalcon/rest-api](https://github.com/phalcon/rest-api) - Implementation of an API application using the Phalcon Framework (1d ago)
-- [phalcon/volt](https://github.com/phalcon/volt) - Volt template engine. (1d ago)
+- [phalcon/cphalcon](https://github.com/phalcon/cphalcon) - High performance, full-stack PHP framework delivered as a C extension. (17h ago)
+- [phalcon/phalcon.io](https://github.com/phalcon/phalcon.io) - phalcon.io website (1d ago)
 
 #### 🔨 Latest Pull Requests I published
 
-- [T6 drop foreign keys column drop](https://github.com/phalcon/migrations/pull/228) on [phalcon/migrations](https://github.com/phalcon/migrations) (1h ago)
-- [T41 namespace config option](https://github.com/phalcon/migrations/pull/226) on [phalcon/migrations](https://github.com/phalcon/migrations) (1h ago)
-- [T223 batch data transaction](https://github.com/phalcon/migrations/pull/224) on [phalcon/migrations](https://github.com/phalcon/migrations) (1h ago)
-- [T221 new table secondary indexes](https://github.com/phalcon/migrations/pull/222) on [phalcon/migrations](https://github.com/phalcon/migrations) (1h ago)
-- [T105 postgresql uuid type](https://github.com/phalcon/migrations/pull/220) on [phalcon/migrations](https://github.com/phalcon/migrations) (1h ago)
-- [T139 mysql numeric column size](https://github.com/phalcon/migrations/pull/219) on [phalcon/migrations](https://github.com/phalcon/migrations) (2h ago)
-- [T216 php cs fixer ci](https://github.com/phalcon/migrations/pull/217) on [phalcon/migrations](https://github.com/phalcon/migrations) (2h ago)
-- [T103 windows ci job](https://github.com/phalcon/crest/pull/110) on [phalcon/crest](https://github.com/phalcon/crest) (4h ago)
-- [T102 test services mysql mariadb](https://github.com/phalcon/crest/pull/109) on [phalcon/crest](https://github.com/phalcon/crest) (4h ago)
-- [T97 make database existing project](https://github.com/phalcon/crest/pull/108) on [phalcon/crest](https://github.com/phalcon/crest) (4h ago)
+- [T290 infection require dev](https://github.com/phalcon/migrations/pull/293) on [phalcon/migrations](https://github.com/phalcon/migrations) (7m ago)
+- [[#14] - The coverage floor of CI is 98.6%](https://github.com/phalcon/crest/pull/124) on [phalcon/crest](https://github.com/phalcon/crest) (49m ago)
+- [Release update for phalcon/phalcon 6.0.0](https://github.com/phalcon/bridge-psr3/pull/44) on [phalcon/bridge-psr3](https://github.com/phalcon/bridge-psr3) (59m ago)
+- [Release update for phalcon/phalcon 6.0.0](https://github.com/phalcon/bridge-psr16/pull/39) on [phalcon/bridge-psr16](https://github.com/phalcon/bridge-psr16) (59m ago)
+- [Release update for phalcon/phalcon 6.0.0](https://github.com/phalcon/bridge-psr11/pull/40) on [phalcon/bridge-psr11](https://github.com/phalcon/bridge-psr11) (59m ago)
+- [Release update for phalcon/phalcon 6.0.0](https://github.com/phalcon/debugbar/pull/153) on [phalcon/debugbar](https://github.com/phalcon/debugbar) (1h ago)
+- [T290 infection process timeout](https://github.com/phalcon/migrations/pull/292) on [phalcon/migrations](https://github.com/phalcon/migrations) (1h ago)
+- [T290 sonarqube octocov infection](https://github.com/phalcon/migrations/pull/291) on [phalcon/migrations](https://github.com/phalcon/migrations) (2h ago)
+- [T286 sqlite primary key order](https://github.com/phalcon/migrations/pull/289) on [phalcon/migrations](https://github.com/phalcon/migrations) (2h ago)
+- [T285 rename column morph](https://github.com/phalcon/migrations/pull/288) on [phalcon/migrations](https://github.com/phalcon/migrations) (2h ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [phalcon/annotations](https://github.com/phalcon/annotations) ([v1.0.0](https://github.com/phalcon/annotations/releases/tag/v1.0.0), 1d ago) - Annotations parser library
-- [phalcon/quill](https://github.com/phalcon/quill) ([v0.6.0](https://github.com/phalcon/quill/releases/tag/v0.6.0), 1d ago)
-- [zephir-lang/zephir](https://github.com/zephir-lang/zephir) ([1.10.0](https://github.com/zephir-lang/zephir/releases/tag/1.10.0), 3d ago) - Zephir is a compiled high-level language aimed to ease the creation of C-extensions for PHP
-- [ioc-interop/interface](https://github.com/ioc-interop/interface) ([1.0.0](https://github.com/ioc-interop/interface/releases/tag/1.0.0), 4d ago) - Interoperable IOC container interfaces.
-- [phalcon/phql](https://github.com/phalcon/phql) ([v1.0.0](https://github.com/phalcon/phql/releases/tag/v1.0.0), 1w ago) - Phalcon Query Language (PHQL).
+- [phalcon/bridge-psr3](https://github.com/phalcon/bridge-psr3) ([v3.0.2](https://github.com/phalcon/bridge-psr3/releases/tag/v3.0.2), 41m ago) - Bridge PSR-3 connects the Phalcon logger and the PSR-3 standard in both directions
+- [phalcon/bridge-psr16](https://github.com/phalcon/bridge-psr16) ([v3.0.1](https://github.com/phalcon/bridge-psr16/releases/tag/v3.0.1), 42m ago) - Bridge PSR-16 connects the Phalcon cache and the PSR-16 standard in both directions
+- [phalcon/bridge-psr11](https://github.com/phalcon/bridge-psr11) ([v2.0.1](https://github.com/phalcon/bridge-psr11/releases/tag/v2.0.1), 43m ago) - Bridge PSR-11 connects the Phalcon Container and the PSR-11 standard in both directions
+- [phalcon/debugbar](https://github.com/phalcon/debugbar) ([v1.0.1](https://github.com/phalcon/debugbar/releases/tag/v1.0.1), 1h ago)
+- [phalcon/talon](https://github.com/phalcon/talon) ([v1.0.5](https://github.com/phalcon/talon/releases/tag/v1.0.5), 2h ago) - Test harness and Phalcon bootstrapping for PHPUnit and beyond - the part of Phalcon that catches the bugs.
 
 #### 🌱 My latest projects
 
