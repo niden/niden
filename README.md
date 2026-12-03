@@ -5,43 +5,43 @@ My name is Nikolaos Dimopoulos. I am a sofware developer (primarily PHP) and am 
 #### 📈 My GitHub Statistics
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg?v=3df6e22b">
-  <img alt="My GitHub Statistics" src="./assets/stats-light.svg?v=3df6e22b">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg?v=a8fb4cff">
+  <img alt="My GitHub Statistics" src="./assets/stats-light.svg?v=a8fb4cff">
 </picture>
 
 #### 👷 Work in Progress
 
-- [phalcon/phalcon.io](https://github.com/phalcon/phalcon.io) - phalcon.io website (17h ago)
 - [phalcon/assets](https://github.com/phalcon/assets) - This repository holds all the assets that Phalcon sites use (17h ago)
 - [phalcon/migrations](https://github.com/phalcon/migrations) - Generate or migrate database changes via migrations. (17h ago)
-- [phalcon/bridge-psr3](https://github.com/phalcon/bridge-psr3) - Bridge PSR-3 connects the Phalcon logger and the PSR-3 standard in both directions (1d ago)
-- [phalcon/rest-api-v6](https://github.com/phalcon/rest-api-v6) - A REST API developed with Phalcon v6 (1d ago)
-- [phalcon/phql](https://github.com/phalcon/phql) - Phalcon Query Language (PHQL). (1d ago)
-- [phalcon/rest-api](https://github.com/phalcon/rest-api) - Implementation of an API application using the Phalcon Framework (1d ago)
-- [phalcon/volt](https://github.com/phalcon/volt) - Volt template engine. (1d ago)
-- [phalcon/invo](https://github.com/phalcon/invo) - Sample application for the Phalcon PHP Framework (1d ago)
-- [phalcon/quill](https://github.com/phalcon/quill) (1d ago)
+- [phalcon/phalcon.io](https://github.com/phalcon/phalcon.io) - phalcon.io website (1d ago)
+- [phalcon/bridge-psr3](https://github.com/phalcon/bridge-psr3) - Bridge PSR-3 connects the Phalcon logger and the PSR-3 standard in both directions (2d ago)
+- [phalcon/rest-api-v6](https://github.com/phalcon/rest-api-v6) - A REST API developed with Phalcon v6 (2d ago)
+- [phalcon/phql](https://github.com/phalcon/phql) - Phalcon Query Language (PHQL). (2d ago)
+- [phalcon/rest-api](https://github.com/phalcon/rest-api) - Implementation of an API application using the Phalcon Framework (2d ago)
+- [phalcon/volt](https://github.com/phalcon/volt) - Volt template engine. (2d ago)
+- [phalcon/invo](https://github.com/phalcon/invo) - Sample application for the Phalcon PHP Framework (2d ago)
+- [phalcon/quill](https://github.com/phalcon/quill) (2d ago)
 
 #### 🔨 Latest Pull Requests I published
 
-- [Remove the class name pattern of the generate compare](https://github.com/phalcon/migrations/pull/385) on [phalcon/migrations](https://github.com/phalcon/migrations) (2h ago)
-- [Stop the file log on a .phalcon file](https://github.com/phalcon/migrations/pull/384) on [phalcon/migrations](https://github.com/phalcon/migrations) (2h ago)
-- [Skip logged versions with no folder and backup folders in run](https://github.com/phalcon/migrations/pull/382) on [phalcon/migrations](https://github.com/phalcon/migrations) (2h ago)
-- [Check the options of the actions](https://github.com/phalcon/migrations/pull/381) on [phalcon/migrations](https://github.com/phalcon/migrations) (2h ago)
-- [Stop generate for a descr with no ts-based](https://github.com/phalcon/migrations/pull/380) on [phalcon/migrations](https://github.com/phalcon/migrations) (2h ago)
-- [One connection for the migration and the log of an action](https://github.com/phalcon/migrations/pull/379) on [phalcon/migrations](https://github.com/phalcon/migrations) (2h ago)
-- [Reset the static state at the start of each action](https://github.com/phalcon/migrations/pull/378) on [phalcon/migrations](https://github.com/phalcon/migrations) (3h ago)
-- [Rollback and export: the earlier definition of all the folders](https://github.com/phalcon/migrations/pull/377) on [phalcon/migrations](https://github.com/phalcon/migrations) (3h ago)
-- [Stream the MySQL export, sort the export by the primary key](https://github.com/phalcon/migrations/pull/376) on [phalcon/migrations](https://github.com/phalcon/migrations) (3h ago)
-- [Write the text NULL of the data as \NULL](https://github.com/phalcon/migrations/pull/375) on [phalcon/migrations](https://github.com/phalcon/migrations) (3h ago)
+- [T393 morph index foreign key changes](https://github.com/phalcon/migrations/pull/409) on [phalcon/migrations](https://github.com/phalcon/migrations) (1h ago)
+- [T343 dialect rules migration connection](https://github.com/phalcon/migrations/pull/408) on [phalcon/migrations](https://github.com/phalcon/migrations) (2h ago)
+- [T402 text default current timestamp](https://github.com/phalcon/migrations/pull/407) on [phalcon/migrations](https://github.com/phalcon/migrations) (3h ago)
+- [Upgrade document](https://github.com/phalcon/migrations/pull/404) on [phalcon/migrations](https://github.com/phalcon/migrations) (4h ago)
+- [Read and write the time precision](https://github.com/phalcon/migrations/pull/401) on [phalcon/migrations](https://github.com/phalcon/migrations) (5h ago)
+- [PostgreSQL read keeps the default expression of a column with a comment](https://github.com/phalcon/migrations/pull/400) on [phalcon/migrations](https://github.com/phalcon/migrations) (6h ago)
+- [Column normal form of each dialect](https://github.com/phalcon/migrations/pull/399) on [phalcon/migrations](https://github.com/phalcon/migrations) (7h ago)
+- [Round-trip report](https://github.com/phalcon/migrations/pull/397) on [phalcon/migrations](https://github.com/phalcon/migrations) (9h ago)
+- [Round-trip failures name their cause](https://github.com/phalcon/migrations/pull/395) on [phalcon/migrations](https://github.com/phalcon/migrations) (9h ago)
+- [Round-trip contract tests of the morph](https://github.com/phalcon/migrations/pull/392) on [phalcon/migrations](https://github.com/phalcon/migrations) (10h ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [phalcon/migrations](https://github.com/phalcon/migrations) ([v5.0.0](https://github.com/phalcon/migrations/releases/tag/v5.0.0), 21h ago) - Generate or migrate database changes via migrations.
-- [phalcon/rest-api-v6](https://github.com/phalcon/rest-api-v6) ([v1.0.0](https://github.com/phalcon/rest-api-v6/releases/tag/v1.0.0), 1d ago) - A REST API developed with Phalcon v6
-- [phalcon/rest-api](https://github.com/phalcon/rest-api) ([v5.1.1](https://github.com/phalcon/rest-api/releases/tag/v5.1.1), 1d ago) - Implementation of an API application using the Phalcon Framework
-- [phalcon/vokuro-adr](https://github.com/phalcon/vokuro-adr) ([v1.0.0](https://github.com/phalcon/vokuro-adr/releases/tag/v1.0.0), 2d ago) - Sample ADR application for Phalcon Framework (Acl, Auth, Security)
-- [phalcon/tutorial](https://github.com/phalcon/tutorial) ([5.17.1](https://github.com/phalcon/tutorial/releases/tag/5.17.1), 2d ago) - Phalcon Tutorial
+- [phalcon/migrations](https://github.com/phalcon/migrations) ([v5.0.0](https://github.com/phalcon/migrations/releases/tag/v5.0.0), 1d ago) - Generate or migrate database changes via migrations.
+- [phalcon/rest-api-v6](https://github.com/phalcon/rest-api-v6) ([v1.0.0](https://github.com/phalcon/rest-api-v6/releases/tag/v1.0.0), 2d ago) - A REST API developed with Phalcon v6
+- [phalcon/rest-api](https://github.com/phalcon/rest-api) ([v5.1.1](https://github.com/phalcon/rest-api/releases/tag/v5.1.1), 2d ago) - Implementation of an API application using the Phalcon Framework
+- [phalcon/vokuro-adr](https://github.com/phalcon/vokuro-adr) ([v1.0.0](https://github.com/phalcon/vokuro-adr/releases/tag/v1.0.0), 3d ago) - Sample ADR application for Phalcon Framework (Acl, Auth, Security)
+- [phalcon/tutorial](https://github.com/phalcon/tutorial) ([5.17.1](https://github.com/phalcon/tutorial/releases/tag/5.17.1), 3d ago) - Phalcon Tutorial
 
 #### 🌱 My latest projects
 
