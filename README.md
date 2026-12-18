@@ -5,41 +5,41 @@ My name is Nikolaos Dimopoulos. I am a sofware developer (primarily PHP) and am 
 #### 📈 My GitHub Statistics
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg?v=c965f85a">
-  <img alt="My GitHub Statistics" src="./assets/stats-light.svg?v=c965f85a">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg?v=c03ef1b3">
+  <img alt="My GitHub Statistics" src="./assets/stats-light.svg?v=c03ef1b3">
 </picture>
 
 #### 👷 Work in Progress
 
-- [phalcon/rest-api](https://github.com/phalcon/rest-api) - Implementation of an API application using the Phalcon Framework (17h ago)
 - [phalcon/assets](https://github.com/phalcon/assets) - This repository holds all the assets that Phalcon sites use (17h ago)
 - [phalcon/migrations](https://github.com/phalcon/migrations) - Generate or migrate database changes via migrations. (17h ago)
-- [phalcon/vokuro-adr](https://github.com/phalcon/vokuro-adr) - Sample ADR application for Phalcon Framework (Acl, Auth, Security) (1d ago)
-- [phalcon/quill](https://github.com/phalcon/quill) (1d ago)
-- [phalcon/vokuro](https://github.com/phalcon/vokuro) - Sample application for Phalcon Framework (Acl, Auth, Security) (1d ago)
-- [phalcon/talon](https://github.com/phalcon/talon) - Test harness and Phalcon bootstrapping for PHPUnit and beyond - the part of Phalcon that catches the bugs. (1d ago)
-- [phalcon/debugbar](https://github.com/phalcon/debugbar) (1d ago)
-- [phalcon/phalcon](https://github.com/phalcon/phalcon) - Phalcon Framework as a PHP implementation (1d ago)
-- [phalcon/phalcon.io](https://github.com/phalcon/phalcon.io) - phalcon.io website (4d ago)
+- [phalcon/rest-api](https://github.com/phalcon/rest-api) - Implementation of an API application using the Phalcon Framework (1d ago)
+- [phalcon/vokuro-adr](https://github.com/phalcon/vokuro-adr) - Sample ADR application for Phalcon Framework (Acl, Auth, Security) (2d ago)
+- [phalcon/quill](https://github.com/phalcon/quill) (2d ago)
+- [phalcon/vokuro](https://github.com/phalcon/vokuro) - Sample application for Phalcon Framework (Acl, Auth, Security) (2d ago)
+- [phalcon/talon](https://github.com/phalcon/talon) - Test harness and Phalcon bootstrapping for PHPUnit and beyond - the part of Phalcon that catches the bugs. (2d ago)
+- [phalcon/debugbar](https://github.com/phalcon/debugbar) (2d ago)
+- [phalcon/phalcon](https://github.com/phalcon/phalcon) - Phalcon Framework as a PHP implementation (2d ago)
+- [phalcon/phalcon.io](https://github.com/phalcon/phalcon.io) - phalcon.io website (5d ago)
 
 #### 🔨 Latest Pull Requests I published
 
-- [T410 expression indexes](https://github.com/phalcon/migrations/pull/460) on [phalcon/migrations](https://github.com/phalcon/migrations) (7h ago)
-- [T347 table drops: generate writes a drop file, run drops the table first, and a rollback drops a created table only when it is empty](https://github.com/phalcon/migrations/pull/459) on [phalcon/migrations](https://github.com/phalcon/migrations) (1d ago)
-- [[#85] - docs: version 2.0 and the upgrade page](https://github.com/phalcon/talon/pull/86) on [phalcon/talon](https://github.com/phalcon/talon) (1d ago)
-- [[#83] - changelog: release 2.0.0](https://github.com/phalcon/talon/pull/84) on [phalcon/talon](https://github.com/phalcon/talon) (1d ago)
-- [[#81] - ci: run the sqlite suite in the test job](https://github.com/phalcon/talon/pull/82) on [phalcon/talon](https://github.com/phalcon/talon) (2d ago)
-- [T346 run makes the plan before any change, stops for a missed version that would take a table back, and run --dry shows the plan](https://github.com/phalcon/migrations/pull/458) on [phalcon/migrations](https://github.com/phalcon/migrations) (2d ago)
-- [T345 one DataFile class for the data files, and the data export in one read transaction](https://github.com/phalcon/migrations/pull/457) on [phalcon/migrations](https://github.com/phalcon/migrations) (2d ago)
-- [[#79] - traits: driver and rest_url come only from the settings](https://github.com/phalcon/talon/pull/80) on [phalcon/talon](https://github.com/phalcon/talon) (2d ago)
-- [[#77] - services: the Memcached address comes only from the settings; the SchemaCommand comment](https://github.com/phalcon/talon/pull/78) on [phalcon/talon](https://github.com/phalcon/talon) (2d ago)
-- [[#75] - resultset: the mock is a test stub, and the tests run on PHPUnit 12.5 and 13](https://github.com/phalcon/talon/pull/76) on [phalcon/talon](https://github.com/phalcon/talon) (2d ago)
+- [T482 refactoring create table](https://github.com/phalcon/migrations/pull/483) on [phalcon/migrations](https://github.com/phalcon/migrations) (1h ago)
+- [T480 refactoring mysql sql](https://github.com/phalcon/migrations/pull/481) on [phalcon/migrations](https://github.com/phalcon/migrations) (1h ago)
+- [T478 refactoring database](https://github.com/phalcon/migrations/pull/479) on [phalcon/migrations](https://github.com/phalcon/migrations) (4h ago)
+- [T476 refactoring dialect](https://github.com/phalcon/migrations/pull/477) on [phalcon/migrations](https://github.com/phalcon/migrations) (5h ago)
+- [T474 search path quote](https://github.com/phalcon/migrations/pull/475) on [phalcon/migrations](https://github.com/phalcon/migrations) (6h ago)
+- [T472 refactoring adapter pieces](https://github.com/phalcon/migrations/pull/473) on [phalcon/migrations](https://github.com/phalcon/migrations) (7h ago)
+- [T470 refactoring key rules](https://github.com/phalcon/migrations/pull/471) on [phalcon/migrations](https://github.com/phalcon/migrations) (7h ago)
+- [T468 octocov allows small drop](https://github.com/phalcon/migrations/pull/469) on [phalcon/migrations](https://github.com/phalcon/migrations) (10h ago)
+- [T466 refactoring local cleanups 2](https://github.com/phalcon/migrations/pull/467) on [phalcon/migrations](https://github.com/phalcon/migrations) (20h ago)
+- [T464 ts-based list](https://github.com/phalcon/migrations/pull/465) on [phalcon/migrations](https://github.com/phalcon/migrations) (22h ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [phalcon/talon](https://github.com/phalcon/talon) ([v2.0.0](https://github.com/phalcon/talon/releases/tag/v2.0.0), 1d ago) - Test harness and Phalcon bootstrapping for PHPUnit and beyond - the part of Phalcon that catches the bugs.
-- [phalcon/assets](https://github.com/phalcon/assets) ([kit-v2.5.1](https://github.com/phalcon/assets/releases/tag/kit-v2.5.1), 3d ago) - This repository holds all the assets that Phalcon sites use
-- [phalcon/crest](https://github.com/phalcon/crest) ([v1.0.1](https://github.com/phalcon/crest/releases/tag/v1.0.1), 4d ago) - The command-line tool for Phalcon projects: create MVC and ADR projects, add a database, generate models, controllers, actions and more, and run the project in docker. For Phalcon v5 (cphalcon) and v6 (phalcon/phalcon).
+- [phalcon/talon](https://github.com/phalcon/talon) ([v2.0.0](https://github.com/phalcon/talon/releases/tag/v2.0.0), 2d ago) - Test harness and Phalcon bootstrapping for PHPUnit and beyond - the part of Phalcon that catches the bugs.
+- [phalcon/assets](https://github.com/phalcon/assets) ([kit-v2.5.1](https://github.com/phalcon/assets/releases/tag/kit-v2.5.1), 4d ago) - This repository holds all the assets that Phalcon sites use
+- [phalcon/crest](https://github.com/phalcon/crest) ([v1.0.1](https://github.com/phalcon/crest/releases/tag/v1.0.1), 5d ago) - The command-line tool for Phalcon projects: create MVC and ADR projects, add a database, generate models, controllers, actions and more, and run the project in docker. For Phalcon v5 (cphalcon) and v6 (phalcon/phalcon).
 - [phalcon/cli-options-parser](https://github.com/phalcon/cli-options-parser) ([v3.0.0](https://github.com/phalcon/cli-options-parser/releases/tag/v3.0.0), 1w ago) - Command line arguments/options parser to use in Phalcon applications.
 - [phalcon/cphalcon](https://github.com/phalcon/cphalcon) ([v5.24.2](https://github.com/phalcon/cphalcon/releases/tag/v5.24.2), 1w ago) - High performance, full-stack PHP framework delivered as a C extension.
 
